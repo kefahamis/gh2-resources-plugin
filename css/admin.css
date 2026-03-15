@@ -1,0 +1,168 @@
+/* Admin Styles for GH2 Resources */
+
+/* Meta Box Layout */
+.gh2-meta-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.gh2-meta-field {
+    flex: 1;
+}
+
+.gh2-meta-field label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.gh2-meta-field .description {
+    margin-top: 5px;
+    color: #646970;
+    font-size: 12px;
+}
+
+.gh2-version-row {
+    background: #f6f7f7;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.gh2-version-notes-field {
+    flex: 2;
+}
+
+/* File Upload */
+.gh2-file-upload-wrapper {
+    padding: 20px;
+    background: #f0f0f1;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.gh2-file-preview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #c3c4c7;
+}
+
+.gh2-file-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.gh2-file-icon {
+    font-size: 24px;
+    color: #2271b1;
+}
+
+.gh2-file-name {
+    font-weight: 500;
+}
+
+.gh2-view-file {
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.gh2-file-upload-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.gh2-upload-or {
+    color: #646970;
+}
+
+.gh2-file-options {
+    padding: 10px 0;
+}
+
+/* Statistics Box */
+.gh2-stats-grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.gh2-stat-item {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    background: #f0f0f1;
+    border-radius: 6px;
+}
+
+.gh2-stat-value {
+    display: block;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.gh2-stat-label {
+    font-size: 11px;
+    color: #646970;
+    text-transform: uppercase;
+}
+
+.gh2-last-download {
+    font-size: 12px;
+    color: #646970;
+}
+
+/* Access Control */
+.gh2-role-checkbox {
+    display: block;
+    margin: 5px 0;
+}
+
+.gh2-expired-notice {
+    color: #d63638;
+    background: #fcf0f1;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.gh2-expired-notice .dashicons {
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/* Admin Columns */
+.gh2-type-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.gh2-download-count {
+    font-weight: 500;
+}
+
+.gh2-expired-badge {
+    display: inline-block;
+    background: #d63638;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 10px;
+    margin-left: 5px;
+}
+
+/* Post Type Icon Color */
+#adminmenu .menu-icon-gh2_resource div.wp-menu-image:before {
+    color: #2e8b57;
+}

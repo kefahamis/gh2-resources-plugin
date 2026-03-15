@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GH2 Resources Plugin Test</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="background-color: #f3f4f6; margin: 0;">
+
+    <!-- Simulate Shortcode Output -->
+    <div id="gh2-resources-app" class="gh2-wrapper">
+        <div class="gh2-container">
+
+            <!-- Header Section -->
+            <div class="gh2-header">
+                <h2>Resources & Documentation</h2>
+                <p>Access essential licensing guides, technical studies, and regulatory frameworks for Kenya's Green
+                    Hydrogen ecosystem.</p>
+            </div>
+
+            <div class="gh2-layout">
+
+                <!-- Main Content (Left) -->
+                <div class="gh2-main">
+
+                    <!-- Search Bar -->
+                    <div class="gh2-search-container">
+                        <i class="gh2-icon-search"></i>
+                        <input type="text" id="gh2-search-input"
+                            placeholder="Search by title, category, file type, or description..." />
+                    </div>
+
+                    <!-- View Controls -->
+                    <div class="gh2-view-controls">
+                        <button class="gh2-view-btn active" data-view="list" title="List View">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <line x1="3" y1="12" x2="21" y2="12"></line>
+                                <line x1="3" y1="18" x2="21" y2="18"></line>
+                            </svg>
+                        </button>
+                        <button class="gh2-view-btn" data-view="grid" title="Grid View">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="3" width="7" height="7"></rect>
+                                <rect x="3" y="14" width="7" height="7"></rect>
+                                <rect x="14" y="14" width="7" height="7"></rect>
+                            </svg>
+                        </button>
+
+                        <div class="gh2-sort-control">
+                            <select id="gh2-sort-select">
+                                <option value="default">Default Order</option>
+                                <option value="title">Title A-Z</option>
+                                <option value="title-desc">Title Z-A</option>
+                                <option value="date">Newest First</option>
+                                <option value="downloads">Most Downloaded</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Resources Grid -->
+                    <div id="gh2-resources-grid" class="gh2-grid gh2-view-list">
+                        <!-- Content injected via JS -->
+                    </div>
+
+                    <div id="gh2-pagination" class="gh2-pagination"></div>
+
+                    <!-- Forms & Links Section -->
+                    <div class="gh2-bottom-sections">
+
+                        <!-- Application Forms -->
+                        <div class="gh2-card gh2-forms-card">
+                            <h3>
+                                <!-- Simple SVG icon for Forms -->
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                                Application Forms
+                            </h3>
+                            <ul class="gh2-list" id="gh2-forms-list">
+                                <!-- Forms injected via JS -->
+                            </ul>
+                        </div>
+
+
+                        <!-- External Portals -->
+                        <div class="gh2-card gh2-portals-card">
+                            <h3>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                Official Portals
+                            </h3>
+                            <ul class="gh2-link-list" id="gh2-portals-list">
+                                <!-- Portals injected via JS -->
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Sidebar Filters (Right) -->
+                <div class="gh2-sidebar">
+                    <div class="gh2-sidebar-inner">
+                        <div class="gh2-filter-header">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                            </svg>
+                            <span>Filter Resources</span>
+                        </div>
+
+                        <div class="gh2-filters" id="gh2-filter-buttons">
+                            <button class="gh2-filter-btn active" data-filter="all">All Resources</button>
+                            <button class="gh2-filter-btn" data-filter="licensing">Licensing & Regulatory</button>
+                            <button class="gh2-filter-btn" data-filter="sector">Sector Guidelines</button>
+                            <button class="gh2-filter-btn" data-filter="publications">Publications</button>
+                            <button class="gh2-filter-btn" data-filter="technical">Technical Studies</button>
+                        </div>
+
+                        <div class="gh2-help-box">
+                            <h4>Need Assistance?</h4>
+                            <p>Contact the GH2 Secretariat for specific licensing queries.</p>
+                            <a href="#contact" class="gh2-contact-link">Contact Support &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
